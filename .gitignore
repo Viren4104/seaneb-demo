@@ -1,0 +1,10 @@
+# Ignore huge dependency folders
+node_modules/
+.next/
+dist/
+build/
+
+# Ignore environment secrets
+.env
+.env.local
+.DS_Store
